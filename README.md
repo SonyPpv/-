@@ -14,8 +14,8 @@
 | Страница | HTML-файл | Стили | Технология |
 |---|---|---|---|
 | Главная | `index.html` | `style.css` | Flexbox |
-| Моя библиотека | `library.html` | `style.css`, `library.css` | CSS Grid |
-| Авторы | `authors.html` | Bootstrap, `style.css`, `authors.css` | Bootstrap 5.3.3 + JavaScript |
+| Моя библиотека | `library.html` |  `library.css` | CSS Grid |
+| Авторы | `authors.html` | `authors.css` | Bootstrap 5.3.3 + JavaScript |
 
 Страницы связаны между собой ссылками «Главная», «Авторы» и «Моя библиотека» в шапке и подвале. Пункты «Каталог» и «Подборки» пока остаются заглушками: этих страниц в проекте нет.
 
